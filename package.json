@@ -1,0 +1,12 @@
+{
+  "name": "simple-socks5-proxy",
+  "version": "1.0.0",
+  "description": "Minimal SOCKS5 proxy with username/password auth (Node.js, stdlib only)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
